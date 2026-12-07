@@ -36,4 +36,4 @@ tags: featured
 
 
 ### Literature:
-Sai Peng, Chen Chen, Helge Bruelheide, Pablo Castro Sánchez‐Bermejo, Anpeng Cheng, Xianglu Deng, Sylvia Haider, Shan Li, Yi Li, Ting Tang, Yujie Xue, Haoru Yan, Bo Yang, Bernhard Schmid, Keping Ma, Xiaojuan Liu<code>&ast;</code>. 2026. Shrubs benefit from being functionally more conservative and distinct from neighbour trees. *Functional Ecology*. Online. [https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70466](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70466).
+Sai Peng, Chen Chen, Helge Bruelheide, Pablo Castro Sánchez‐Bermejo, Anpeng Cheng, Xianglu Deng, Sylvia Haider, Shan Li, Yi Li, Ting Tang, Yujie Xue, Haoru Yan, Bo Yang, Bernhard Schmid, Keping Ma, Xiaojuan Liu<code>&ast;</code>. 2026. Shrubs benefit from being functionally more conservative and distinct from neighbour trees. *Functional Ecology*. 40(11):3512-3525. [https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70466](https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2435.70466).
