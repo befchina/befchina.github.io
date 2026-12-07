@@ -35,4 +35,4 @@ Saproxylic insect community assembly is structured by deadwood and forest habita
 
 
 ### Literature:
-Massimo Martini<code>&ast;</code>, Matteo Dadda, Felix Fornoff, Heike Feldhaar, Arong Luo, Finn Rehling, Joshua E. Spitz, Michael Staab, Simon Thorn, Chao-Dong Zhu, Alexandra-Maria Klein<code>&ast;</code>. 2026. Moisture limits the diversity of nesting bees, wasps, and parasitoids in lying and standing deadwood. *Basic and Applied Ecology*. [https://www.sciencedirect.com/science/article/pii/S1439179126000757?via%3Dihub](https://www.sciencedirect.com/science/article/pii/S1439179126000757?via%3Dihub)
+Massimo Martini<code>&ast;</code>, Matteo Dadda, Felix Fornoff, Heike Feldhaar, Arong Luo, Finn Rehling, Joshua E. Spitz, Michael Staab, Simon Thorn, Chao-Dong Zhu, Alexandra-Maria Klein<code>&ast;</code>. 2026. Moisture limits the diversity of nesting bees, wasps, and parasitoids in lying and standing deadwood. *Basic and Applied Ecology*. 97:151865. [https://www.sciencedirect.com/science/article/pii/S1439179126000757?via%3Dihub](https://www.sciencedirect.com/science/article/pii/S1439179126000757?via%3Dihub)
