@@ -33,4 +33,4 @@ Anthropogenic disturbances threaten forest biodiversity and the ecosystem functi
 </span></p>
 
 ### Literature:
-Yannan Chen, Yu Chen, Yuhui Ding, Gexia Qiao<code>&ast;</code>, Jun Chen<code>&ast;</code>. 2026. Effects of subtropical forest tree species richness on soil mite biodiversity and soil quality. *Basic and Applied Ecology*. Online. [https://www.sciencedirect.com/science/article/pii/S1439179126000320?via%3Dihub](https://www.sciencedirect.com/science/article/pii/S1439179126000320?via%3Dihub).
+Yannan Chen, Yu Chen, Yuhui Ding, Gexia Qiao<code>&ast;</code>, Jun Chen<code>&ast;</code>. 2026. Effects of subtropical forest tree species richness on soil mite biodiversity and soil quality. *Basic and Applied Ecology*. 96:151822. [https://www.sciencedirect.com/science/article/pii/S1439179126000320?via%3Dihub](https://www.sciencedirect.com/science/article/pii/S1439179126000320?via%3Dihub).
