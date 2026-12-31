@@ -36,4 +36,4 @@ Plant–herbivorous insect interactions are crucial for deciphering plant defens
 
 
 ### Literature:
-Yumei Pan, Sirong Zhang, Yvonne Oelmann, Xiaojuan Liu, Thomas Scholten,Naili Zhang<code>&ast;</code>. 2026. Tree diversity enhances defense-related metabolite diversity of host trees in subtropical forests. Current Biodiversity 2:260007.[https://www.sciengine.com/currentbiodiversity/doi/10.3724/cbd.20260007](https://www.sciengine.com/currentbiodiversity/doi/10.3724/cbd.20260007).
+Yumei Pan, Sirong Zhang, Yvonne Oelmann, Xiaojuan Liu, Thomas Scholten,Naili Zhang<code>&ast;</code>. 2026. Tree diversity enhances defense-related metabolite diversity of host trees in subtropical forests. *Current Biodiversity*. 2:260007.[https://www.sciengine.com/currentbiodiversity/doi/10.3724/cbd.20260007](https://www.sciengine.com/currentbiodiversity/doi/10.3724/cbd.20260007).
