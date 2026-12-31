@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title:  "Tree diversity enhances defense-related metabolite diversity of host trees in subtropical forests"
 author: Yumei Pan
